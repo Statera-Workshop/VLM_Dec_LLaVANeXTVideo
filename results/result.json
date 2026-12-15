@@ -1,0 +1,17 @@
+{
+ "name": "vlm_llava_video",
+ "group": "VLM",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "answers above chance",
+ "metric": "yes/no accuracy",
+ "value": 0.98,
+ "chance": 0.5,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.022,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-15 09:33",
+ "notes": "llava-hf/LLaVA-NeXT-Video-7B-hf; 100 balanced questions; said yes 52"
+}
